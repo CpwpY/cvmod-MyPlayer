@@ -1,0 +1,28 @@
+{
+	"base_atk_range": 90.0,
+	"base_dash_cd": 1.0,
+	"base_defend_size": 65.0,
+	"color": [
+		1.0,
+		1.0,
+		1.0
+	],
+	"cost": 0,
+	"display_name": "JustTest",
+	"first_dig_order": 0,
+	"jump_speed": 200.0,
+	"jump_speed_factor": 650.0,
+	"move_speed": 625.0,
+	"outline_color": [
+		0.0,
+		0.0,
+		0.0
+	],
+	"set_ball_order": 0,
+	"set_force": 100.0,
+	"spike_force": 150.0,
+	"spike_order": 0,
+	"spike_size": 1.0,
+	"st_consume_speed": 0.5,
+	"st_recover_speed": 0.16
+}
